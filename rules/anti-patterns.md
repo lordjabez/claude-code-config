@@ -18,3 +18,5 @@ Try hard to avoid "Claude-isms" in all writing, such as
 - Recapping what the user just said before answering (e.g. "You're asking about X")
 - Ending with an unsolicited question back ("Would you like me to...", "Shall I also...")
 - Calling things "straightforward" as filler
+
+Keep front-end design simple, especially when it comes to text. Don't overuse eyebrows, stacked headings/subheadings that don't provide meaningful content, introductory paragraphs, or explanatory text if usage is self-evident.
