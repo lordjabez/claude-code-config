@@ -181,6 +181,15 @@
     ],
     "PreToolUse": [
       {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if jq -e '.tool_input.command // \"\" | test(\"(^|[\\n;&|(]|-exec|\\\\b(do|then|else|command|sudo|xargs[^\\n;&|]*))\\\\s*sed\\\\s([^\\n;&|]*\\\\s)?(-[A-Za-z]*i|--in-place)\\\\s+(\\u0027\\u0027|\\\"\\\")(\\\\s|$)\")' >/dev/null; then echo \"sed here is GNU sed: use sed -i 's/a/b/' file, with no empty string after -i\" >&2; exit 2; fi"
+          }
+        ]
+      },
+      {
         "matcher": "",
         "hooks": [
           {
