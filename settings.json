@@ -110,46 +110,6 @@
   },
   "model": "opus",
   "hooks": {
-    "Notification": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "claude-status notify",
-            "async": true
-          }
-        ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/jud/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "PermissionRequest": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "claude-status notify",
-            "async": true
-          }
-        ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/jud/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
     "PostToolUse": [
       {
         "matcher": "Edit|MultiEdit|Write",
@@ -157,24 +117,6 @@
           {
             "type": "command",
             "command": "f=$(jq -r '.tool_input.file_path // empty'); case \"$f\" in \"$CLAUDE_PROJECT_DIR\"/*.md) markdownlint --disable MD013 -- \"$f\" || $(exit 2) ;; esac"
-          }
-        ]
-      },
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "claude-status notify",
-            "async": true
-          }
-        ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/jud/.config/iterm2/cc-status"
           }
         ]
       }
@@ -188,136 +130,6 @@
             "command": "if jq -e '.tool_input.command // \"\" | test(\"(^|[\\n;&|(]|-exec|\\\\b(do|then|else|command|sudo|xargs[^\\n;&|]*))\\\\s*sed\\\\s([^\\n;&|]*\\\\s)?(-[A-Za-z]*i|--in-place)\\\\s+(\\u0027\\u0027|\\\"\\\")(\\\\s|$)\")' >/dev/null; then echo \"sed here is GNU sed: use sed -i 's/a/b/' file, with no empty string after -i\" >&2; exit 2; fi"
           }
         ]
-      },
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "claude-status notify",
-            "async": true
-          }
-        ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/jud/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "SessionEnd": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "claude-status notify",
-            "async": true
-          }
-        ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/jud/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "SessionStart": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "claude-status notify",
-            "async": true
-          }
-        ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/jud/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "Stop": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "claude-status notify",
-            "async": true
-          }
-        ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/jud/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "StopFailure": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/jud/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "SubagentStop": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/jud/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "TaskCompleted": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "claude-status notify",
-            "async": true
-          }
-        ]
-      }
-    ],
-    "UserPromptSubmit": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "claude-status notify",
-            "async": true
-          }
-        ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/jud/.config/iterm2/cc-status"
-          }
-        ]
       }
     ]
   },
@@ -326,18 +138,17 @@
     "command": "python3 /Users/jud/.claude/status.py"
   },
   "enabledPlugins": {
-    "create-skill@claude-skills": true,
-    "update-documentation@claude-skills": true,
-    "write-as-jud@claude-skills": true,
-    "style-of-the-faith@claude-skills": true
+    "cc-plugin-you-should-know@builtin": true,
+    "keypad@claude-logi-mx-keypad": true,
+    "write-as-jud@synced": true,
+    "style-of-the-faith@synced": true
   },
   "extraKnownMarketplaces": {
-    "claude-skills": {
+    "claude-logi-mx-keypad": {
       "source": {
-        "source": "github",
-        "repo": "lordjabez/claude-skills"
-      },
-      "autoUpdate": true
+        "source": "directory",
+        "path": "/Users/jud/Projects/lordjabez/claude-logi-mx-keypad"
+      }
     }
   },
   "spinnerVerbs": {
@@ -404,11 +215,6 @@
       "Brewing Pym Particles",
       "Wielding all six Infinity Stones"
     ]
-  },
-  "modelSettings": {
-    "claude-opus-5": {
-      "effortLevel": "high"
-    }
   },
   "tui": "fullscreen",
   "skipDangerousModePermissionPrompt": true,
