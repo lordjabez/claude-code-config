@@ -15,15 +15,15 @@ Useful context for any project.
 
 ## Operating System
 
-- macOS (primary and only development platform)
-- Window management: macOS Spaces + Mission Control (no third-party tiling app)
-- Launcher: Spotlight (no Raycast/Alfred)
+- MacOS (primary and only development platform)
+- Window management: MacOS Spaces + Mission Control (no third-party tiling app)
+- Launcher: Spotlight
 
 ## Terminal and Shell
 
 - **Terminal**: iTerm2
 - **Shell**: bash
-- **Multiplexer**: tmux (used heavily by the `cos` Chief of Staff system)
+- **Multiplexer**: tmux
 - Common terminal patterns: split panes, named tabs, tmux sessions
 
 ## Editors
@@ -63,19 +63,15 @@ Multiple tools depending on customer context (not locked into one ecosystem):
   right tool for the job
 - **Git**: signs all commits (requires interactivity), standard GitHub workflow
 
+## Issues
+
+When working in a GitHub repository, track to-dos and deferred work as GitHub issues,
+not in the README or other docs. Reference the issue number in related commits.
+
 ## AI Tooling
 
 - **Claude Code**: heavy daily user for both software development and
   non-coding workflows
-- **Chief of Staff (`cos`)**: custom bash CLI at `/usr/local/bin/cos` that
-  integrates tmux + Claude Code for AI-powered executive assistant workflows
-  - `cos session <name>` -- start/resume named AI sessions in tmux
-  - `cos inbox "text"` -- quick capture notes, files, clipboard contents
-  - `cos inbox --clipboard` -- capture clipboard to inbox
-  - `cos task morning-briefing` -- generate AI-synthesized daily briefing
-  - `cos ls` -- list active sessions
-  - Source repo: `/Users/jud/Projects/ips/chief-of-staff`
-  - Everything is git-tracked and auto-pushed
 
 ## Work Profile
 
@@ -87,13 +83,7 @@ Multiple tools depending on customer context (not locked into one ecosystem):
 
 ## Workflow Patterns
 
-- Starts the day with a `cos task morning-briefing` that synthesizes tracking
-  files into an emailed briefing
-- Uses named cos sessions for focused work blocks (research, writing,
-  strategic review)
-- Captures thoughts and tasks throughout the day via `cos inbox` (text notes,
-  clipboard captures, file drops)
 - Switches between coding and meeting contexts frequently
-- Multiple macOS Spaces for context separation on the ultrawide
+- Multiple MacOS Spaces for context separation on the ultrawide
 - MX Creative Console keypad pages organized per-app with auto-switching
   profiles in Logi Options+
